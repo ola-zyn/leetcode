@@ -2,11 +2,11 @@ class Solution {
 public:
     double findMedianSortedArrays(vector<int>& nums1, vector<int>& nums2) {
         if(nums1.size() > nums2.size()) swap(nums1, nums2);
-        int n = nums1.size();//n <= m
+        int n = nums1.size();
         int m = nums2.size();
         int t = (n + m + 1) / 2;
 
-        int left = 0, right = n; //ile liczb bierzemy z nums1
+        int left = 0, right = n;
 
         while(left < right){
             int mid = (left + right + 1) / 2;

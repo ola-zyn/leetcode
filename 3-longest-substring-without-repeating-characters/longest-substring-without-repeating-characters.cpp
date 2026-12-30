@@ -7,7 +7,7 @@ public:
         int left = 0;
         int n = s.size();
 
-        for(int i = 0; i < n && n - left > ans; i++){
+        for(int i = 0; i < n && n - left > ans; ++i){
             left = max(left, last[s[i]]);
             last[s[i]] = i + 1;
             ans = max(ans, i - left + 1);

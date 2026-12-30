@@ -1,8 +1,9 @@
 class Solution {
 public:
     vector<int> twoSum(vector<int>& nums, int target) {
+        int n = nums.size();
         unordered_map<int, int> m;
-        for(int i = 0; i < nums.size(); i++){
+        for(int i = 0; i < n; i++){
             if(m.count(target - nums[i])) return {i, m[target - nums[i]]};
             m[nums[i]] = i;
         }

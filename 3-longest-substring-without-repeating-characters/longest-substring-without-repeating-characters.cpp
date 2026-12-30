@@ -12,6 +12,8 @@ public:
                 left = max(left, last[s[i]]);
             }
             last[s[i]] = i + 1;
+
+            if(s.size() - left < ans) break;
         }
 
         ans = max((int)s.size() - left, ans);
